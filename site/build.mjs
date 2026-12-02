@@ -17,6 +17,13 @@ const OUT = path.join(ROOT, "dist");
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, "site.config.json"), "utf8"));
 site.url = site.url.replace(/\/$/, "");
 const links = readJSON(path.join(ROOT, "content", "links.json"), {});
+const affiliateUrlToKey = {};
+for (const [key, val] of Object.entries(links)) {
+  if (key.startsWith("_")) continue;
+  const u = typeof val === "string" ? val : val.url;
+  affiliateUrlToKey[u] = key;
+  affiliateUrlToKey[u.replace(/\/$/, "")] = key;
+}
 
 // ---------- helpers ----------
 function readJSON(file, fallback) {
@@ -68,6 +75,11 @@ function renderMarkdown(md) {
     return `<h${level} id="${id}">${inner}</h${level}>`;
   });
   html = html.replace(/<a href="([^"]+)"([^>]*)>/g, (all, href, rest) => {
+    // An affiliate URL that is registered in links.json is turned into its /go/<key>/ link automatically
+    const unescaped = href.replace(/&amp;/g, "&");
+    if (affiliateUrlToKey[unescaped] || affiliateUrlToKey[unescaped.replace(/\/$/, "")]) {
+      href = `/go/${affiliateUrlToKey[unescaped] || affiliateUrlToKey[unescaped.replace(/\/$/, "")]}/`;
+    }
     if (href.startsWith("/go/")) {
       const key = href.replace(/^\/go\//, "").replace(/\/$/, "");
       if (!links[key]) console.warn(`  ! Affiliate link "/go/${key}/" is not defined in content/links.json`);
