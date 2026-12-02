@@ -1,5 +1,12 @@
 {
-  "_README": "Affiliate links. Key = short name used as /go/<key>/ in articles. Value = your affiliate URL from the ASP / partner dashboard. Keys starting with _ are ignored.",
-  "example-host": "https://example.com/?ref=REPLACE_WITH_YOUR_AFFILIATE_ID",
-  "example-vpn": "https://example.com/?ref=REPLACE_WITH_YOUR_AFFILIATE_ID"
+  "_README": "Affiliate links. Key = short name used as /go/<key>/ in articles. Value = your affiliate URL from the ASP / partner dashboard. Keys starting with _ are ignored. Articles may also use the affiliate URL itself: if it matches a value here, the site turns it into /go/<key>/ automatically.",
+  "mangools": "https://mangools.com/#a6b07d9a96aee0846e82be90f",
+  "predis": "https://predis.ai/?ref=daiki-2de06f",
+  "seranking": "https://seranking.com/?ga=5351876&source=link",
+  "woodpecker": "https://woodpecker.co/?red=staxsi",
+  "simplybook": "https://simplybook.me?ref=daiki_yamawaki_ce59f",
+  "rb2b": "https://rb2b.com/?ref=daiki",
+  "spiral": "https://spiral.ad/?ref=tl9augb",
+  "warmy": "https://warmy.io?fpr=daiki-df96e2",
+  "storydoc": "https://www.storydoc.com/?via=daiki"
 }
