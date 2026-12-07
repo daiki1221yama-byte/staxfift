@@ -195,4 +195,4 @@ It's designed for non-technical users, with templates, a drag-and-drop editor, a
 
 If you're a solopreneur, coach, or small business owner who wants lead-capture pages and a simple site without hiring a developer, Leadpages is a strong contender for the best landing page builder for small business. Unlimited visitors on every plan keep costs predictable, and the editor is built for people who'd rather focus on their offer than on code. The trial is short, so plan to publish one real page during the week.
 
-👉 **[Start your Leadpages trial](https://www.leadpages.com/)** and publish one real opt-in page this week. Seeing your first sign-ups arrive is the quickest way to know if it fits.
+👉 **[Start your Leadpages trial](/go/leadpages/)** and publish one real opt-in page this week. Seeing your first sign-ups arrive is the quickest way to know if it fits.
