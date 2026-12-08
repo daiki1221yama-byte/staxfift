@@ -2,6 +2,7 @@
 title: Best Cold Email Software: lemlist vs 6 Alternatives
 description: Looking for the best cold email software? Compare lemlist with Instantly, Smartlead, Woodpecker, Reply.io, Apollo.io and Mailshake.
 date: 2026-11-14
+updated: 2026-12-08
 category: software
 ---
 
@@ -94,6 +95,8 @@ Smartlead's FAQ says all plans come with a free trial and no credit card is requ
 Woodpecker puts deliverability first. Its plans include unlimited email accounts and several warm-ups, and the Multichannel plan combines email and LinkedIn actions in one campaign. Features listed on the pricing page include A/B tests with up to five versions, spintax, dynamic snippets, an AI email writer, and a centralized inbox. Pipedrive and HubSpot two-way sync, plus API and webhooks, are available as add-ons.
 
 The 14-day free trial needs no credit card and covers either 14 days or 500 cold emails, whichever comes first. Woodpecker suits careful senders who'd rather protect their domain than maximize volume.
+
+👉 **[Try Woodpecker free for 14 days](/go/woodpecker/)** — no credit card needed.
 
 ### Reply.io
 
@@ -196,3 +199,5 @@ It can be, especially for agencies that want multichannel campaigns. Just compar
 If you want cold outreach that reaches inboxes and sounds like a real person, lemlist is a strong candidate for the best cold email software for small B2B teams. Email, LinkedIn, calls, and text messages live in one sequence, warm-up is included, and the built-in database helps you find the right people faster. The 14-day trial includes the Multichannel features, so you can test the full workflow before you commit.
 
 👉 **[Start your free lemlist trial](https://www.lemlist.com/)** and build one real multichannel sequence for a small, well-targeted list. The replies you get in two weeks will tell you more than any feature list.
+
+If protecting your domain matters more than multichannel features, **[start a Woodpecker trial](/go/woodpecker/)** instead — it's deliverability-first and needs no credit card.
