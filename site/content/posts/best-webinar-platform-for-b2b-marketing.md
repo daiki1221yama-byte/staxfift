@@ -97,6 +97,8 @@ Demio is built for marketing webinars. Pricing is per host, with attendee room s
 
 Demio offers a 14-day free trial that includes Growth features, limited to 20 attendees and one-hour sessions. It suits marketing teams that want a focused webinar tool with strong calls to action.
 
+👉 **[Try Demio free for 14 days](/go/demio/)**
+
 ### WebinarJam
 
 WebinarJam is popular with course creators and marketers who sell directly from webinars. Pricing is in flat tiers capped by attendees per webinar, with more hosts and longer sessions on higher tiers. Its homepage says attendees join instantly from their browser or device. Features include live chat, polls and surveys, live offer displays, a whiteboard, and automatic replays. Automated webinars are supported, and its sister product EverWebinar is included on Basic and higher plans.
